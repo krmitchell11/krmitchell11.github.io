@@ -88,7 +88,8 @@ img {
 }
 
 .name strong {
-    background-color: #C6A58B;
+    background-color: #C6A58B !important;
+    color: inherit;
 }
 
 .section-header {
